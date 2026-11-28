@@ -16,7 +16,7 @@
             World of Tanks news: Read the latest news on the free MMO World of Tanks game, the best game for all players
         </description>
         <language> en </language>
-        <pubDate>Sat, 28 Nov 2026 09:48:42 GMT</pubDate>
+        <pubDate>Sat, 28 Nov 2026 15:45:40 GMT</pubDate>
 
         <image>
             <url>https://worldoftanks.com/static/6.16.1_aee7f5/portalnews/img/news.png</url>
@@ -24,6 +24,56 @@
             <link>https://worldoftanks.com/en/news/</link>
         </image>
 
+        
+            <item>
+                <title>WoT Monthly: December</title>
+                <link>https://worldoftanks.com/en/news/general-news/wot-monthly-december-2026/</link>
+                <description>
+                    <![CDATA[
+
+<div>
+    Holiday Ops with Steve Buscemi, Winter Raid, and Tankmas Twitch Drops: preview December's events and plan your festive season!
+</div>
+
+<div>
+    <a href="https://worldoftanks.com/en/news/general-news/wot-monthly-december-2026/">Read more</a>
+    
+        <a href="https://discord.gg/YQ7N4U2DRF" target="_blank"> Discuss </a>
+    
+</div>]]>
+                </description>
+                <guid isPermaLink="true">https://worldoftanks.com/en/news/general-news/wot-monthly-december-2026/</guid>
+                <pubDate>Sat, 28 Nov 2026 13:00:01 GMT</pubDate>
+                <category domain="https://worldoftanks.com/en/news/general-news/">General News</category>
+                
+                <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/wot-monthly-dec-2026-1022x360.jpg" length="216011" type="image/jpeg" />
+                
+            </item>
+        
+            <item>
+                <title>Festive Token Store: Unwrap Rewards With Twitch Drops</title>
+                <link>https://worldoftanks.com/en/news/live-streams/festive-token-store-winter-2026/</link>
+                <description>
+                    <![CDATA[
+
+<div>
+    Watch your favorite World of Tanks streams and collect Festive Tokens to exchange for vehicles, festive styles, Commanders, and more!
+</div>
+
+<div>
+    <a href="https://worldoftanks.com/en/news/live-streams/festive-token-store-winter-2026/">Read more</a>
+    
+        <a href="https://discord.gg/YQ7N4U2DRF" target="_blank"> Discuss </a>
+    
+</div>]]>
+                </description>
+                <guid isPermaLink="true">https://worldoftanks.com/en/news/live-streams/festive-token-store-winter-2026/</guid>
+                <pubDate>Sat, 28 Nov 2026 13:00:00 GMT</pubDate>
+                <category domain="https://worldoftanks.com/en/news/live-streams/">Live Streams</category>
+                
+                <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/festive_token_store_thumbnail__1022x360.jpg" length="275676" type="image/jpeg" />
+                
+            </item>
         
             <item>
                 <title>Steve Buscemi Is on the Case in Holiday Ops 2027!</title>
@@ -472,56 +522,6 @@
                 <category domain="https://worldoftanks.com/en/news/general-news/">General News</category>
                 
                 <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/maneuvers_nov26_1022x360.jpg" length="196454" type="image/jpeg" />
-                
-            </item>
-        
-            <item>
-                <title>Honoring Heroes: Veterans Day</title>
-                <link>https://worldoftanks.com/en/news/general-news/veterans-remembrance-day-november-2026/</link>
-                <description>
-                    <![CDATA[
-
-<div>
-    Join us from November 9 through November 13 for a special mission, Twitch Drops, and commemorative 2D styles honoring those who served.
-</div>
-
-<div>
-    <a href="https://worldoftanks.com/en/news/general-news/veterans-remembrance-day-november-2026/">Read more</a>
-    
-        <a href="https://discord.gg/YQ7N4U2DRF" target="_blank"> Discuss </a>
-    
-</div>]]>
-                </description>
-                <guid isPermaLink="true">https://worldoftanks.com/en/news/general-news/veterans-remembrance-day-november-2026/</guid>
-                <pubDate>Mon, 09 Nov 2026 09:00:00 GMT</pubDate>
-                <category domain="https://worldoftanks.com/en/news/general-news/">General News</category>
-                
-                <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/1022x360_remembrance_day_kv_%281%29.jpg" length="137230" type="image/jpeg" />
-                
-            </item>
-        
-            <item>
-                <title>Update 2.4.2: Join the Common Test!</title>
-                <link>https://worldoftanks.com/en/news/updates/2-4-2-CT/</link>
-                <description>
-                    <![CDATA[
-
-<div>
-    Check out the Advent Calendar, experience improved sound effects, and customize almost every vehicle in the game with 3D attachments!
-</div>
-
-<div>
-    <a href="https://worldoftanks.com/en/news/updates/2-4-2-CT/">Read more</a>
-    
-        <a href="https://discord.gg/YQ7N4U2DRF" target="_blank"> Discuss </a>
-    
-</div>]]>
-                </description>
-                <guid isPermaLink="true">https://worldoftanks.com/en/news/updates/2-4-2-CT/</guid>
-                <pubDate>Thu, 05 Nov 2026 15:57:55 GMT</pubDate>
-                <category domain="https://worldoftanks.com/en/news/updates/">Updates</category>
-                
-                <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/update-2-4-2_thumbnail_1022x360.jpg" length="129833" type="image/jpeg" />
                 
             </item>
         
