@@ -16,7 +16,7 @@
             World of Tanks news: Read the latest news on the free MMO World of Tanks game, the best game for all players
         </description>
         <language> en </language>
-        <pubDate>Mon, 30 Nov 2026 09:50:04 GMT</pubDate>
+        <pubDate>Mon, 30 Nov 2026 15:50:03 GMT</pubDate>
 
         <image>
             <url>https://worldoftanks.com/static/6.16.1_aee7f5/portalnews/img/news.png</url>
@@ -24,6 +24,56 @@
             <link>https://worldoftanks.com/en/news/</link>
         </image>
 
+        
+            <item>
+                <title>Celebrate Holiday Ops 2027!</title>
+                <link>https://worldoftanks.com/en/news/general-news/holiday-ops-2027/</link>
+                <description>
+                    <![CDATA[
+
+<div>
+    Join the grand festival anchored by Steve Buscemi. Complete his Assignments, decorate your new Village, open Large Boxes, and get yourself a husky!
+</div>
+
+<div>
+    <a href="https://worldoftanks.com/en/news/general-news/holiday-ops-2027/">Read more</a>
+    
+        <a href="https://discord.gg/YQ7N4U2DRF" target="_blank"> Discuss </a>
+    
+</div>]]>
+                </description>
+                <guid isPermaLink="true">https://worldoftanks.com/en/news/general-news/holiday-ops-2027/</guid>
+                <pubDate>Mon, 30 Nov 2026 13:00:01 GMT</pubDate>
+                <category domain="https://worldoftanks.com/en/news/general-news/">General News</category>
+                
+                <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/1022x360_-_thumbnail_yjnrgs3.jpg" length="217348" type="image/jpeg" />
+                
+            </item>
+        
+            <item>
+                <title>Holiday Ops 2027: Event Guide</title>
+                <link>https://worldoftanks.com/en/news/general-news/holiday-ops-2027-event-guide/</link>
+                <description>
+                    <![CDATA[
+
+<div>
+    Learn how to collect resources, boost your festive bonuses, complete Steve Buscemi's Assignments, and earn rewards in Holiday Ops 2027.
+</div>
+
+<div>
+    <a href="https://worldoftanks.com/en/news/general-news/holiday-ops-2027-event-guide/">Read more</a>
+    
+        <a href="https://discord.gg/YQ7N4U2DRF" target="_blank"> Discuss </a>
+    
+</div>]]>
+                </description>
+                <guid isPermaLink="true">https://worldoftanks.com/en/news/general-news/holiday-ops-2027-event-guide/</guid>
+                <pubDate>Mon, 30 Nov 2026 13:00:00 GMT</pubDate>
+                <category domain="https://worldoftanks.com/en/news/general-news/">General News</category>
+                
+                <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/1022x360_d0nayn7.jpg" length="143445" type="image/jpeg" />
+                
+            </item>
         
             <item>
                 <title>Well-Deserved Reward 2026: A Free Branch and a New Vehicle Are Waiting!</title>
@@ -472,56 +522,6 @@
                 <category domain="https://worldoftanks.com/en/news/specials/">Specials</category>
                 
                 <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/thumbnail__1022x360_RJoLXjQ.jpg" length="234863" type="image/jpeg" />
-                
-            </item>
-        
-            <item>
-                <title>Polish Independence Day: Get the New Krazownik!</title>
-                <link>https://worldoftanks.com/en/news/specials/polish-independence-day-2026/</link>
-                <description>
-                    <![CDATA[
-
-<div>
-    Celebrate Polish Independence Day with special missions, a brand-new 2D style, Polish vehicle offers, and Twitch Drops!
-</div>
-
-<div>
-    <a href="https://worldoftanks.com/en/news/specials/polish-independence-day-2026/">Read more</a>
-    
-        <a href="https://discord.gg/YQ7N4U2DRF" target="_blank"> Discuss </a>
-    
-</div>]]>
-                </description>
-                <guid isPermaLink="true">https://worldoftanks.com/en/news/specials/polish-independence-day-2026/</guid>
-                <pubDate>Wed, 11 Nov 2026 09:00:00 GMT</pubDate>
-                <category domain="https://worldoftanks.com/en/news/specials/">Specials</category>
-                
-                <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/polish_independance_1022x360_%286%29.jpg" length="166670" type="image/jpeg" />
-                
-            </item>
-        
-            <item>
-                <title>Welcome Black Signal: A New Event Like No Other</title>
-                <link>https://worldoftanks.com/en/news/general-news/black-signal-november-2026/</link>
-                <description>
-                    <![CDATA[
-
-<div>
-    Fire up your engines for Black Signal, a new 7v7 event for Tier X vehicles continuing the story of the Sector 3 campaign. Capture antennas, rack up Data Packets, and return to the fight after destruction.
-</div>
-
-<div>
-    <a href="https://worldoftanks.com/en/news/general-news/black-signal-november-2026/">Read more</a>
-    
-        <a href="https://discord.gg/YQ7N4U2DRF" target="_blank"> Discuss </a>
-    
-</div>]]>
-                </description>
-                <guid isPermaLink="true">https://worldoftanks.com/en/news/general-news/black-signal-november-2026/</guid>
-                <pubDate>Tue, 10 Nov 2026 13:00:00 GMT</pubDate>
-                <category domain="https://worldoftanks.com/en/news/general-news/">General News</category>
-                
-                <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/black_signal_1022x360_thumbnail_cut.jpg" length="122459" type="image/jpeg" />
                 
             </item>
         
