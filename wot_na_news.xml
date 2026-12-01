@@ -16,7 +16,7 @@
             World of Tanks news: Read the latest news on the free MMO World of Tanks game, the best game for all players
         </description>
         <language> en </language>
-        <pubDate>Tue, 01 Dec 2026 09:48:49 GMT</pubDate>
+        <pubDate>Tue, 01 Dec 2026 15:51:32 GMT</pubDate>
 
         <image>
             <url>https://worldoftanks.com/static/6.16.1_aee7f5/portalnews/img/news.png</url>
@@ -24,6 +24,31 @@
             <link>https://worldoftanks.com/en/news/</link>
         </image>
 
+        
+            <item>
+                <title>Large Boxes: Everything You Love and More</title>
+                <link>https://worldoftanks.com/en/news/general-news/holiday-ops-2027-large-boxes/</link>
+                <description>
+                    <![CDATA[
+
+<div>
+    Guaranteed 250 gold in every Box, with a chance for extra gold, Tier VIII–X Premium vehicles, stunning 3D styles, 3D attachments, and more!
+</div>
+
+<div>
+    <a href="https://worldoftanks.com/en/news/general-news/holiday-ops-2027-large-boxes/">Read more</a>
+    
+        <a href="https://discord.gg/YQ7N4U2DRF" target="_blank"> Discuss </a>
+    
+</div>]]>
+                </description>
+                <guid isPermaLink="true">https://worldoftanks.com/en/news/general-news/holiday-ops-2027-large-boxes/</guid>
+                <pubDate>Tue, 01 Dec 2026 11:00:00 GMT</pubDate>
+                <category domain="https://worldoftanks.com/en/news/general-news/">General News</category>
+                
+                <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/preview_lb_2027.jpg" length="149192" type="image/jpeg" />
+                
+            </item>
         
             <item>
                 <title>A Flurry of Offers: Four Festive Favorites for Week 1!</title>
@@ -51,7 +76,7 @@
             </item>
         
             <item>
-                <title>Micropatch Release on December 2</title>
+                <title>Micropatch Release on December 2 (Updated)</title>
                 <link>https://worldoftanks.com/en/news/updates/micro-patch-2-4-2_3/</link>
                 <description>
                     <![CDATA[
@@ -497,31 +522,6 @@
                 <category domain="https://worldoftanks.com/en/news/competitive-gaming/">Competitive Gaming</category>
                 
                 <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/wci-2026-final-1022x360.jpg" length="163302" type="image/jpeg" />
-                
-            </item>
-        
-            <item>
-                <title>Terminator 2: Judgment Day—The T-832 Returns</title>
-                <link>https://worldoftanks.com/en/news/specials/t2-bundles-november-2026/</link>
-                <description>
-                    <![CDATA[
-
-<div>
-    Celebrate 35 years of Terminator 2: Judgment Day with the T-832, iconic Commanders, and movie-inspired customizations!
-</div>
-
-<div>
-    <a href="https://worldoftanks.com/en/news/specials/t2-bundles-november-2026/">Read more</a>
-    
-        <a href="https://discord.gg/YQ7N4U2DRF" target="_blank"> Discuss </a>
-    
-</div>]]>
-                </description>
-                <guid isPermaLink="true">https://worldoftanks.com/en/news/specials/t2-bundles-november-2026/</guid>
-                <pubDate>Wed, 18 Nov 2026 09:00:00 GMT</pubDate>
-                <category domain="https://worldoftanks.com/en/news/specials/">Specials</category>
-                
-                <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/t-832-1022x360_MgKviBT.jpg" length="86076" type="image/jpeg" />
                 
             </item>
         
