@@ -16,7 +16,7 @@
             World of Tanks news: Read the latest news on the free MMO World of Tanks game, the best game for all players
         </description>
         <language> en </language>
-        <pubDate>Thu, 03 Dec 2026 20:50:34 GMT</pubDate>
+        <pubDate>Fri, 04 Dec 2026 09:51:14 GMT</pubDate>
 
         <image>
             <url>https://worldoftanks.com/static/6.16.1_aee7f5/portalnews/img/news.png</url>
@@ -24,6 +24,31 @@
             <link>https://worldoftanks.com/en/news/</link>
         </image>
 
+        
+            <item>
+                <title>Holiday Ops 2027 and Large Boxes Sales Delayed in NA</title>
+                <link>https://worldoftanks.com/en/news/general-news/holiday-ops-tech-issue-dec-2026/</link>
+                <description>
+                    <![CDATA[
+
+<div>
+    
+</div>
+
+<div>
+    <a href="https://worldoftanks.com/en/news/general-news/holiday-ops-tech-issue-dec-2026/">Read more</a>
+    
+        <a href="https://discord.gg/YQ7N4U2DRF" target="_blank"> Discuss </a>
+    
+</div>]]>
+                </description>
+                <guid isPermaLink="true">https://worldoftanks.com/en/news/general-news/holiday-ops-tech-issue-dec-2026/</guid>
+                <pubDate>Fri, 04 Dec 2026 09:20:31 GMT</pubDate>
+                <category domain="https://worldoftanks.com/en/news/general-news/">General News</category>
+                
+                <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/generic_loudspeakers-1022x360.png" length="143167" type="image/png" />
+                
+            </item>
         
             <item>
                 <title>Large Boxes: Everything You Love and More</title>
@@ -76,31 +101,6 @@
             </item>
         
             <item>
-                <title>Micropatch Release on December 2 (Updated)</title>
-                <link>https://worldoftanks.com/en/news/updates/micro-patch-2-4-2_3/</link>
-                <description>
-                    <![CDATA[
-
-<div>
-    The servers will receive an update to improve the game quality and/or fix technical issues.
-</div>
-
-<div>
-    <a href="https://worldoftanks.com/en/news/updates/micro-patch-2-4-2_3/">Read more</a>
-    
-        <a href="https://discord.gg/YQ7N4U2DRF" target="_blank"> Discuss </a>
-    
-</div>]]>
-                </description>
-                <guid isPermaLink="true">https://worldoftanks.com/en/news/updates/micro-patch-2-4-2_3/</guid>
-                <pubDate>Tue, 01 Dec 2026 09:00:00 GMT</pubDate>
-                <category domain="https://worldoftanks.com/en/news/updates/">Updates</category>
-                
-                <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/micro_patch_wot_1022x360.jpg" length="103588" type="image/jpeg" />
-                
-            </item>
-        
-            <item>
                 <title>Get into the Festive Spirit with Boosteroid and WoT!</title>
                 <link>https://worldoftanks.com/en/news/specials/boosteroid-december-2026/</link>
                 <description>
@@ -122,6 +122,31 @@
                 <category domain="https://worldoftanks.com/en/news/specials/">Specials</category>
                 
                 <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/1022x360_thumbnail_boosteroid_december_2026.jpg" length="197575" type="image/jpeg" />
+                
+            </item>
+        
+            <item>
+                <title>Micropatch Release on December 2 (Updated)</title>
+                <link>https://worldoftanks.com/en/news/updates/micro-patch-2-4-2_3/</link>
+                <description>
+                    <![CDATA[
+
+<div>
+    The servers will receive an update to improve the game quality and/or fix technical issues.
+</div>
+
+<div>
+    <a href="https://worldoftanks.com/en/news/updates/micro-patch-2-4-2_3/">Read more</a>
+    
+        <a href="https://discord.gg/YQ7N4U2DRF" target="_blank"> Discuss </a>
+    
+</div>]]>
+                </description>
+                <guid isPermaLink="true">https://worldoftanks.com/en/news/updates/micro-patch-2-4-2_3/</guid>
+                <pubDate>Tue, 01 Dec 2026 09:00:00 GMT</pubDate>
+                <category domain="https://worldoftanks.com/en/news/updates/">Updates</category>
+                
+                <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/micro_patch_wot_1022x360.jpg" length="103588" type="image/jpeg" />
                 
             </item>
         
@@ -497,31 +522,6 @@
                 <category domain="https://worldoftanks.com/en/news/updates/">Updates</category>
                 
                 <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/update-2-4-2_thumbnail_1022x360.jpg" length="129833" type="image/jpeg" />
-                
-            </item>
-        
-            <item>
-                <title>WCI 2026: Tune In for the Big One!</title>
-                <link>https://worldoftanks.com/en/news/competitive-gaming/wci-announcement-2026/</link>
-                <description>
-                    <![CDATA[
-
-<div>
-    Watch eight elite teams battle it out while you pick up Drops and get exclusive bundles!
-</div>
-
-<div>
-    <a href="https://worldoftanks.com/en/news/competitive-gaming/wci-announcement-2026/">Read more</a>
-    
-        <a href="https://discord.gg/YQ7N4U2DRF" target="_blank"> Discuss </a>
-    
-</div>]]>
-                </description>
-                <guid isPermaLink="true">https://worldoftanks.com/en/news/competitive-gaming/wci-announcement-2026/</guid>
-                <pubDate>Thu, 19 Nov 2026 09:00:00 GMT</pubDate>
-                <category domain="https://worldoftanks.com/en/news/competitive-gaming/">Competitive Gaming</category>
-                
-                <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/wci-2026-final-1022x360.jpg" length="163302" type="image/jpeg" />
                 
             </item>
         
