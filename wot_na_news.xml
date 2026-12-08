@@ -16,7 +16,7 @@
             World of Tanks news: Read the latest news on the free MMO World of Tanks game, the best game for all players
         </description>
         <language> en </language>
-        <pubDate>Tue, 08 Dec 2026 09:51:26 GMT</pubDate>
+        <pubDate>Tue, 08 Dec 2026 15:48:58 GMT</pubDate>
 
         <image>
             <url>https://worldoftanks.com/static/6.17.0_044857/portalnews/img/news.png</url>
@@ -24,6 +24,31 @@
             <link>https://worldoftanks.com/en/news/</link>
         </image>
 
+        
+            <item>
+                <title>Winter Raid: Join the Gift-Fueled Mayhem!</title>
+                <link>https://worldoftanks.com/en/news/general-news/holiday-ops-2027-winter-raid/</link>
+                <description>
+                    <![CDATA[
+
+<div>
+    Join three-team battles in a magical miniature world—collect gifts and earn festive rewards.
+</div>
+
+<div>
+    <a href="https://worldoftanks.com/en/news/general-news/holiday-ops-2027-winter-raid/">Read more</a>
+    
+        <a href="https://discord.gg/YQ7N4U2DRF" target="_blank"> Discuss </a>
+    
+</div>]]>
+                </description>
+                <guid isPermaLink="true">https://worldoftanks.com/en/news/general-news/holiday-ops-2027-winter-raid/</guid>
+                <pubDate>Tue, 08 Dec 2026 13:00:00 GMT</pubDate>
+                <category domain="https://worldoftanks.com/en/news/general-news/">General News</category>
+                
+                <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/ho2027-winter-raid_1022x360_1.jpg" length="118155" type="image/jpeg" />
+                
+            </item>
         
             <item>
                 <title>A Flurry of Offers: Four Festive Premiums for Week 2!</title>
@@ -497,31 +522,6 @@
                 <category domain="https://worldoftanks.com/en/news/competitive-gaming/">Competitive Gaming</category>
                 
                 <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/winter_invitational_amd_opera-v3_1022x360.png" length="248554" type="image/png" />
-                
-            </item>
-        
-            <item>
-                <title>Black Friday Merch Deals for Every Commander</title>
-                <link>https://worldoftanks.com/en/news/merchandise/black-friday-merch-2026/</link>
-                <description>
-                    <![CDATA[
-
-<div>
-    Discover Black Friday deals on World of Tanks merch, from everyday essentials to tank models, with great savings to be found!
-</div>
-
-<div>
-    <a href="https://worldoftanks.com/en/news/merchandise/black-friday-merch-2026/">Read more</a>
-    
-        <a href="https://discord.gg/YQ7N4U2DRF" target="_blank"> Discuss </a>
-    
-</div>]]>
-                </description>
-                <guid isPermaLink="true">https://worldoftanks.com/en/news/merchandise/black-friday-merch-2026/</guid>
-                <pubDate>Fri, 20 Nov 2026 15:00:00 GMT</pubDate>
-                <category domain="https://worldoftanks.com/en/news/merchandise/">Merchandise</category>
-                
-                <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/black_friday_bizdev_2026_1022x360.jpg" length="250893" type="image/jpeg" />
                 
             </item>
         
