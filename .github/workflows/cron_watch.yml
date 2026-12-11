@@ -1,0 +1,43 @@
+{
+ "name": "cron_watch",
+ "on": {
+  "schedule": [
+   {
+    "cron": "17 * * * *"
+   }
+  ],
+  "workflow_dispatch": {
+   "inputs": {
+    "test_alert": {
+     "description": "Also post a TEST message to #opsec",
+     "type": "boolean",
+     "default": false
+    }
+   }
+  }
+ },
+ "concurrency": {
+  "group": "cron_watch",
+  "cancel-in-progress": false
+ },
+ "permissions": {
+  "contents": "read"
+ },
+ "jobs": {
+  "watch": {
+   "runs-on": "ubuntu-latest",
+   "timeout-minutes": 5,
+   "steps": [
+    {
+     "name": "Check UCC WP-Cron health (OI-142)",
+     "env": {
+      "KEY": "${{ secrets.SCIF_CRON_KEY }}",
+      "HOOK": "${{ secrets.OPSEC_WEBHOOK_URL }}",
+      "TEST_ALERT": "${{ github.event.inputs.test_alert || 'false' }}"
+     },
+     "run": "set -u\nU=\"https://ucc.ninjaned.com/Ready%20Room/tools/beat/wpcron_health.php\"\nA=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126.0.0.0 Safari/537.36\"\nif [ -z \"${HOOK:-}\" ]; then echo \"::error::secret OPSEC_WEBHOOK_URL missing\"; exit 1; fi\npost() {\n  jq -n --arg c \"$1\" '{username:\"UCC Cron Watch\", content:$c}' \\\n    | curl -s -m 20 -o /dev/null -w \"discord http=%{http_code}\\n\" -H \"Content-Type: application/json\" -d @- \"$HOOK\"\n}\nif [ \"${TEST_ALERT:-false}\" = \"true\" ]; then\n  post \"TEST -- UCC Cron Watch (GitHub cron_watch, manual run). No action needed.\"\nfi\nif [ -z \"${KEY:-}\" ]; then post \"UCC Cron Watch: secret SCIF_CRON_KEY missing in GitHub repo -- watch is blind.\"; exit 1; fi\nCODE=000\nfor i in 1 2; do\n  CODE=$(curl -s -m 30 -A \"$A\" -H \"X-SCIF-Cron-Key: $KEY\" -o body.json -w \"%{http_code}\" \"$U\") || true\n  CODE=${CODE:0:3}; [ -n \"$CODE\" ] || CODE=000\n  [ \"$CODE\" = \"200\" ] && break\n  sleep 20\ndone\nOK=$(jq -r '.ok // false' body.json 2>/dev/null || echo false)\nif [ \"$CODE\" = \"200\" ] && [ \"$OK\" = \"true\" ]; then\n  echo \"healthy: $(cat body.json)\"\n  exit 0\nfi\nOV=$(jq -r '.overdue // \"?\"' body.json 2>/dev/null || echo \"?\")\nOM=$(jq -r '.oldest_overdue_min // \"?\"' body.json 2>/dev/null || echo \"?\")\nRP=$(jq -r 'if has(\"runner_present\") then (.runner_present|tostring) else \"?\" end' body.json 2>/dev/null || echo \"?\")\ncase \"$CODE\" in\n  503) WHY=\"WP-Cron jobs overdue=$OV (oldest ${OM} min), runner_present=$RP\" ;;\n  302|401|403) WHY=\"health page refused the cron key (http=$CODE) -- check scif_gate / SCIF_CRON_KEY\" ;;\n  000) WHY=\"no answer from ucc.ninjaned.com (timeout / site down)\" ;;\n  *) WHY=\"health page http=$CODE\" ;;\nesac\npost \"UCC WP-Cron NOT OK: $WHY. UCC scheduled jobs may not be running. See /home/ninjan6/cron_runners/README.html (OI-142).\"\necho \"::error::$WHY\"\nexit 1\n"
+    }
+   ]
+  }
+ }
+}
