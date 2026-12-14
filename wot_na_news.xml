@@ -16,7 +16,7 @@
             World of Tanks news: Read the latest news on the free MMO World of Tanks game, the best game for all players
         </description>
         <language> en </language>
-        <pubDate>Sun, 13 Dec 2026 20:47:15 GMT</pubDate>
+        <pubDate>Mon, 14 Dec 2026 09:51:53 GMT</pubDate>
 
         <image>
             <url>https://worldoftanks.com/static/6.17.0_044857/portalnews/img/news.png</url>
@@ -24,6 +24,31 @@
             <link>https://worldoftanks.com/en/news/</link>
         </image>
 
+        
+            <item>
+                <title>A Flurry of Offers: Four Festive Premiums for Week 3</title>
+                <link>https://worldoftanks.com/en/news/specials/december-offers-2026-week-3/</link>
+                <description>
+                    <![CDATA[
+
+<div>
+    Treat your Garage to the Bofors Tornvagn, ISU-152K, GSOR 1010 FB, or ELC EVEN 90! Explore offers for gold, with bundles full of festive extras.
+</div>
+
+<div>
+    <a href="https://worldoftanks.com/en/news/specials/december-offers-2026-week-3/">Read more</a>
+    
+        <a href="https://discord.gg/YQ7N4U2DRF" target="_blank"> Discuss </a>
+    
+</div>]]>
+                </description>
+                <guid isPermaLink="true">https://worldoftanks.com/en/news/specials/december-offers-2026-week-3/</guid>
+                <pubDate>Mon, 14 Dec 2026 09:00:00 GMT</pubDate>
+                <category domain="https://worldoftanks.com/en/news/specials/">Specials</category>
+                
+                <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/december-offers-2026-week-3_1022x360.jpg" length="127963" type="image/jpeg" />
+                
+            </item>
         
             <item>
                 <title>Holiday Shopping Spree: Tank Models and Apparel</title>
@@ -47,6 +72,31 @@
                 <category domain="https://worldoftanks.com/en/news/merchandise/">Merchandise</category>
                 
                 <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/amazon-first-legion-dec-2026-1022x360.jpg" length="191279" type="image/jpeg" />
+                
+            </item>
+        
+            <item>
+                <title>Festive Streams: Support Creators, Spread Cheer, and Earn Rewards</title>
+                <link>https://worldoftanks.com/en/news/live-streams/festive-streams-december-2026/</link>
+                <description>
+                    <![CDATA[
+
+<div>
+    Support your favorite streamers, join charity fundraisers, and celebrate December with festive crew skins, special Twitch Drops, and more!
+</div>
+
+<div>
+    <a href="https://worldoftanks.com/en/news/live-streams/festive-streams-december-2026/">Read more</a>
+    
+        <a href="https://discord.gg/YQ7N4U2DRF" target="_blank"> Discuss </a>
+    
+</div>]]>
+                </description>
+                <guid isPermaLink="true">https://worldoftanks.com/en/news/live-streams/festive-streams-december-2026/</guid>
+                <pubDate>Sat, 12 Dec 2026 13:00:00 GMT</pubDate>
+                <category domain="https://worldoftanks.com/en/news/live-streams/">Live Streams</category>
+                
+                <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/festive_streams_26_thumbnail__1022x360.jpg" length="231235" type="image/jpeg" />
                 
             </item>
         
@@ -472,56 +522,6 @@
                 <category domain="https://worldoftanks.com/en/news/general-news/">General News</category>
                 
                 <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/advent-calendar-2026_v2_1022x360.jpg" length="172066" type="image/jpeg" />
-                
-            </item>
-        
-            <item>
-                <title>Micropatch Release on November 27</title>
-                <link>https://worldoftanks.com/en/news/updates/micro-patch-2-4-2_2/</link>
-                <description>
-                    <![CDATA[
-
-<div>
-    The servers will receive an update to improve the game quality and/or fix technical issues.
-</div>
-
-<div>
-    <a href="https://worldoftanks.com/en/news/updates/micro-patch-2-4-2_2/">Read more</a>
-    
-        <a href="https://discord.gg/YQ7N4U2DRF" target="_blank"> Discuss </a>
-    
-</div>]]>
-                </description>
-                <guid isPermaLink="true">https://worldoftanks.com/en/news/updates/micro-patch-2-4-2_2/</guid>
-                <pubDate>Thu, 26 Nov 2026 11:00:00 GMT</pubDate>
-                <category domain="https://worldoftanks.com/en/news/updates/">Updates</category>
-                
-                <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/micro_patch_wot_1022x360.jpg" length="103588" type="image/jpeg" />
-                
-            </item>
-        
-            <item>
-                <title>The WCI 2026 Finals Are Here!</title>
-                <link>https://worldoftanks.com/en/news/live-streams/wci-finals-2026/</link>
-                <description>
-                    <![CDATA[
-
-<div>
-    The world's top teams are in China to crown the 2026 International Champion! Watch live and earn Drops.
-</div>
-
-<div>
-    <a href="https://worldoftanks.com/en/news/live-streams/wci-finals-2026/">Read more</a>
-    
-        <a href="https://discord.gg/YQ7N4U2DRF" target="_blank"> Discuss </a>
-    
-</div>]]>
-                </description>
-                <guid isPermaLink="true">https://worldoftanks.com/en/news/live-streams/wci-finals-2026/</guid>
-                <pubDate>Thu, 26 Nov 2026 09:00:00 GMT</pubDate>
-                <category domain="https://worldoftanks.com/en/news/live-streams/">Live Streams</category>
-                
-                <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/wci-2026-final-1022x360.jpg" length="163302" type="image/jpeg" />
                 
             </item>
         
