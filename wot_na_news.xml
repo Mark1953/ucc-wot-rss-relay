@@ -16,7 +16,7 @@
             World of Tanks news: Read the latest news on the free MMO World of Tanks game, the best game for all players
         </description>
         <language> en </language>
-        <pubDate>Wed, 30 Dec 2026 09:47:38 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 15:48:32 GMT</pubDate>
 
         <image>
             <url>https://worldoftanks.com/static/6.17.0_044857/portalnews/img/news.png</url>
@@ -24,6 +24,31 @@
             <link>https://worldoftanks.com/en/news/</link>
         </image>
 
+        
+            <item>
+                <title>WoT Monthly: January</title>
+                <link>https://worldoftanks.com/en/news/general-news/wot-monthly-january-2027/</link>
+                <description>
+                    <![CDATA[
+
+<div>
+    Update 2.4.3, a new Czechoslovak branch, two more Tier XIs, updated Crucible system, Onslaught Season of the Crimson Phoenix, plus more.
+</div>
+
+<div>
+    <a href="https://worldoftanks.com/en/news/general-news/wot-monthly-january-2027/">Read more</a>
+    
+        <a href="https://discord.gg/YQ7N4U2DRF" target="_blank"> Discuss </a>
+    
+</div>]]>
+                </description>
+                <guid isPermaLink="true">https://worldoftanks.com/en/news/general-news/wot-monthly-january-2027/</guid>
+                <pubDate>Wed, 30 Dec 2026 13:00:00 GMT</pubDate>
+                <category domain="https://worldoftanks.com/en/news/general-news/">General News</category>
+                
+                <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/wot-monthly-jan-2027-1022x360.jpg" length="230389" type="image/jpeg" />
+                
+            </item>
         
             <item>
                 <title>A Flurry of Offers: Four Festive Premiums for Week 5</title>
@@ -497,31 +522,6 @@
                 <category domain="https://worldoftanks.com/en/news/general-news/">General News</category>
                 
                 <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/preview_lb_2027.jpg" length="149192" type="image/jpeg" />
-                
-            </item>
-        
-            <item>
-                <title>A Flurry of Offers: Four Festive Favorites for Week 1!</title>
-                <link>https://worldoftanks.com/en/news/specials/december-offers-2026-week-1/</link>
-                <description>
-                    <![CDATA[
-
-<div>
-    Treat your Garage to the Object 252U, XM66F, Centurion Mk. 5/1 RAAC, or T92! Explore offers for gold, with bundles full of festive extras.
-</div>
-
-<div>
-    <a href="https://worldoftanks.com/en/news/specials/december-offers-2026-week-1/">Read more</a>
-    
-        <a href="https://discord.gg/YQ7N4U2DRF" target="_blank"> Discuss </a>
-    
-</div>]]>
-                </description>
-                <guid isPermaLink="true">https://worldoftanks.com/en/news/specials/december-offers-2026-week-1/</guid>
-                <pubDate>Tue, 01 Dec 2026 09:00:01 GMT</pubDate>
-                <category domain="https://worldoftanks.com/en/news/specials/">Specials</category>
-                
-                <enclosure url="https://na-wotp.wgcdn.co/dcont/fb/image/december-offers-2026-week-1_thumbnail_1022x360.jpg" length="125339" type="image/jpeg" />
                 
             </item>
         
